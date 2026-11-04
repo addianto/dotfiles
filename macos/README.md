@@ -1,6 +1,13 @@
 # Mac OS-specific Configuration
 
-TBD.
+The [`Brewfile`](./brewfile/Brewfile) lists packages I use in my Mac OS-based device.
+
+To install, create a symbolic link to the Brewfile in `$HOME/.config`:
+
+```shell
+cd $HOME/.config
+ln -s $PATH_TO_DOTFILES/macos/brewfile/Brewfile
+```
 
 ## References
 
