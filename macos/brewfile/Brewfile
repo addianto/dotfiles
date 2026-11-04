@@ -22,7 +22,6 @@ brew "rcmdnk/file/brew-file", trusted: true
 brew "scrcpy"
 brew "vale"
 brew "zsh"
-cask "ungoogled-chromium"
 cask "discord"
 cask "joplin"
 cask "librewolf"
@@ -31,6 +30,7 @@ cask "obs"
 cask "pear-devs/pear/pear-desktop", trusted: true
 cask "scroll-reverser"
 cask "syncthing-app"
+cask "ungoogled-chromium"
 cask "viscosity"
 cask "zotero"
 mas "AdGuard for Safari", id: 1440147259
@@ -44,7 +44,7 @@ tap "btwld/fvm"
 tap "golangci/tap"
 tap "oven-sh/bun"
 
-brew "oven-sh/bun/bun", trusted: true
+brew "btwld/fvm/fvm@4.3.2", trusted: true
 brew "difftastic"
 brew "fd"
 brew "git"
@@ -54,11 +54,11 @@ brew "golangci/tap/golangci-lint", trusted: true
 brew "hadolint"
 brew "jq"
 brew "k6"
-brew "btwld/fvm/fvm@4.3.2", trusted: true
 brew "neovide"
 brew "neovim"
 brew "node"
 brew "opentofu"
+brew "oven-sh/bun/bun", trusted: true
 brew "pnpm"
 brew "python@3.14"
 brew "ruby@3.2"
@@ -70,13 +70,15 @@ brew "tree-sitter-cli"
 brew "trivy"
 brew "uv"
 brew "scorecard"
+cask "alacritty"
 cask "azure-cli"
+cask "bruno"
 cask "mactex-no-gui"
 cask "dbeaver-community"
 cask "jetbrains-toolbox"
 cask "temurin@25"
 cask "vscodium"
-cask "alacritty"
+cask "yaak"
 
 ## K8S/Containers
 brew "helm"
