@@ -28,7 +28,7 @@ properties:
         Id: RedHat.Podman
         Source: winget
         Ensure: Present
-        Version: "5.8.3"
+        Version: "5.8.10"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installPodmanDesktop
       directives:

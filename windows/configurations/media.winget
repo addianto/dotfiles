@@ -19,7 +19,7 @@ properties:
         Id: dotPDN.PaintDotNet
         Source: winget
         Ensure: Present
-        Version: "5.1.12"
+        Version: "5.2"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installKrita
       directives:
