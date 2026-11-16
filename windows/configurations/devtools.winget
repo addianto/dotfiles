@@ -223,7 +223,7 @@ properties:
         Id: OpenTofu.Tofu
         Source: winget
         Ensure: Present
-        Version: "1.13.1"
+        Version: "1.13.9"
     - resource: xPSDesiredStateConfiguration/xEnvironment
       id: setRustupHome
       directives:
@@ -244,7 +244,7 @@ properties:
         Id: Rustlang.Rustup
         Source: winget
         Ensure: Present
-        Version: "1.29.2"
+        Version: "1.29.3"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installBruno
       directives:
@@ -350,4 +350,4 @@ properties:
         Id: Nvidia.CUDA
         Source: winget
         Ensure: Present
-        Version: "13.4"
+        Version: "13.5"

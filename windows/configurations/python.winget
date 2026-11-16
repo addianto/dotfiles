@@ -11,15 +11,15 @@ properties:
         MinVersion: "10.0.19041"
   resources:
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: installPython3
+      id: installPythonLauncher315
       directives:
-        description: Install Python 3
+        description: Install Python Launcher 3.15
         allowPrerelease: true
       settings:
-        Id: Python.Python.3.14
+        Id: Python.Launcher
         Source: winget
         Ensure: Present
-        Version: "3.14.10"
+        Version: "3.15.2"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installUv
       directives:
