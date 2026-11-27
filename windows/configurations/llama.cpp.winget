@@ -10,7 +10,7 @@ properties:
       settings:
         MinVersion: "10.0.19041"
   resources:
-    # v1.0.0 assets are found at nightly build b12359
+    # v1.1.0 assets are found at nightly build b12774
     - resource: xPSDesiredStateConfiguration/xRemoteFile
       id: downloadLlamaCpp
       directives:
@@ -19,11 +19,11 @@ properties:
       settings:
         # TODO: Figure out how to specify the path via environment variable.
         #       The related DSC resource currently does not support this: https://github.com/dsccommunity/xPSDesiredStateConfiguration/blob/main/source/DSCResources/DSC_xRemoteFile/DSC_xRemoteFile.psm1
-        DestinationPath: "C:\\Temp\\llama_v1.0.0.zip"
-        Uri: https://github.com/ggml-org/llama.cpp/releases/download/b12359/llama-b12359-bin-win-cuda-13.5-x64.zip
+        DestinationPath: "C:\\Temp\\llama_v1.1.0.zip"
+        Uri: https://github.com/ggml-org/llama.cpp/releases/download/b12774/llama-b12774-bin-win-cuda-13.5-x64.zip
         MatchSource: true
         ChecksumType: SHA256
-        Checksum: 1de9ca1ff408d6e348ea0007c6880ad2393311a02e7799bcde26dc16daef03dd
+        Checksum: 28ebbb62c43039b54e3e0b6da9c2cf869c5747ddb5731070684a2c5ec106638f
     - resource: xPSDesiredStateConfiguration/xRemoteFile
       id: downloadCUDART13
       directives:
@@ -31,7 +31,7 @@ properties:
         allowPrerelease: true
       settings:
         DestinationPath: "C:\\Temp\\cudart_13.5.zip"
-        Uri: https://github.com/ggml-org/llama.cpp/releases/download/b12359/cudart-llama-bin-win-cuda-13.5-x64.zip
+        Uri: https://github.com/ggml-org/llama.cpp/releases/download/b12774/cudart-llama-bin-win-cuda-13.5-x64.zip
         MatchSource: true
         ChecksumType: SHA256
         Checksum: c2bf4cc202bfbaaa7a0b75f5082457c3811326947bb216059b72839d844e9cba
