@@ -16,6 +16,7 @@ properties:
       directives:
         description: Download llama.cpp
         allowPrerelease: true
+        securityContext: elevated
       settings:
         # TODO: Figure out how to specify the path via environment variable.
         #       The related DSC resource currently does not support this: https://github.com/dsccommunity/xPSDesiredStateConfiguration/blob/main/source/DSCResources/DSC_xRemoteFile/DSC_xRemoteFile.psm1
@@ -29,6 +30,7 @@ properties:
       directives:
         description: Download CUDA Runtime 13.5
         allowPrerelease: true
+        securityContext: elevated
       settings:
         DestinationPath: "C:\\Temp\\cudart_13.5.zip"
         Uri: https://github.com/ggml-org/llama.cpp/releases/download/b12774/cudart-llama-bin-win-cuda-13.5-x64.zip
