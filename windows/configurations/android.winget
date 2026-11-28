@@ -29,4 +29,4 @@ properties:
         Id: Google.AndroidCLI
         Source: winget
         Ensure: Present
-        Version: "1.1.16717390"
+        Version: "1.1.16919734"

@@ -64,4 +64,4 @@ properties:
         Id: Mozilla.Thunderbird.en-GB
         Source: winget
         Ensure: Present
-        Version: "160.0"
+        Version: "161.0"
