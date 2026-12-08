@@ -6,7 +6,6 @@ cask_args require_sha: true
 ## Core packages
 tap "homebrew/bundle"
 tap "homebrew/services"
-tap "buo/cask-upgrade"
 tap "rcmdnk/file"
 
 ## Common
@@ -19,19 +18,19 @@ brew "gnupg"
 brew "mas"
 brew "openssh"
 brew "pinentry-mac" if OS.mac?
-brew "rcmdnk/file/brew-file"
+brew "rcmdnk/file/brew-file", trusted: true
 brew "scrcpy"
 brew "vale"
 brew "zsh"
-cask "ungoogled-chromium"
 cask "discord"
 cask "joplin"
-cask "librewolf", args: { no_quarantine: true }
+cask "librewolf"
 cask "obs"
 # pear-desktop is YouTube Music client
-cask "pear-desktop", args: { no_quarantine: true }
+cask "pear-devs/pear/pear-desktop", trusted: true
 cask "scroll-reverser"
-cask "syncthing-app", args: { no_quarantine: true }
+cask "syncthing-app"
+cask "ungoogled-chromium"
 cask "viscosity"
 cask "zotero"
 mas "AdGuard for Safari", id: 1440147259
@@ -41,24 +40,28 @@ mas "Windows App", id: 1295203466
 mas "WireGuard", id: 1451685025
 
 ## Development Tools
-tap "leoafarias/fvm"
+tap "btwld/fvm"
+tap "golangci/tap"
 tap "oven-sh/bun"
 
-brew "bun"
+brew "btwld/fvm/fvm@4.3.2", trusted: true
 brew "difftastic"
 brew "fd"
 brew "git"
 brew "git-lfs"
 brew "git-xet"
+brew "golangci/tap/golangci-lint", trusted: true
 brew "hadolint"
 brew "jq"
 brew "k6"
-brew "leoafarias/fvm/fvm@4.0.5"
 brew "neovide"
 brew "neovim"
 brew "node"
 brew "opentofu"
+brew "oven-sh/bun/bun", trusted: true
+brew "pgvector"
 brew "pnpm"
+brew "postgresql@17"
 brew "python@3.14"
 brew "ruby@3.2"
 brew "ruff"
@@ -69,13 +72,16 @@ brew "tree-sitter-cli"
 brew "trivy"
 brew "uv"
 brew "scorecard"
+cask "alacritty"
+cask "android-cli"
 cask "azure-cli"
+cask "bruno"
 cask "mactex-no-gui"
 cask "dbeaver-community"
 cask "jetbrains-toolbox"
 cask "temurin@25"
 cask "vscodium"
-cask "alacritty", args: { no_quarantine: true }
+cask "yaak"
 
 ## K8S/Containers
 brew "helm"
@@ -96,8 +102,8 @@ cask "zoom"
 mas "Slack", id: 803453959
 
 ## AI/LLM
+brew "llama.cpp"
 cask "antigravity-cli"
-cask "llama.cpp"
 mas "Draw Things", id: 6444050820
 
 ## Fonts
