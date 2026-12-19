@@ -16,6 +16,7 @@ brew "czkawka"
 brew "flac"
 brew "gnupg"
 brew "mas"
+brew "markdownlint-cli2"
 brew "openssh"
 brew "pinentry-mac" if OS.mac?
 brew "rcmdnk/file/brew-file", trusted: true
