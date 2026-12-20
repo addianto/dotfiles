@@ -16,10 +16,12 @@ such as:
 - `XDG_CACHE_HOME`
 
 On Windows, configure the environment variables manually via the Control Panel.
-Some automation might possible in the future using [`xPSDesiredStateConfiguration`](https://github.com/dsccommunity/xPSDesiredStateConfiguration) module.
-On Linux, run [`xdg.sh`](./config/bash/common.d/xdg.sh) script at least once.
+Some automation might be possible in the future using the
+[`xPSDesiredStateConfiguration`](https://github.com/dsccommunity/xPSDesiredStateConfiguration)
+module.
+On Linux, run the [`xdg.sh`](./config/bash/common.d/xdg.sh) script once.
 
-After setting up environment variables, create the XDG directories:
+After setting up the environment variables, create the XDG directories:
 
 ```shell
 mkdir -p "$XDG_DATA_HOME"
@@ -38,11 +40,11 @@ ln -s nvim "$XDG_CONFIG_HOME/nvim"
 ```
 
 > Note: On Windows, use the `New-Item -Type SymbolicLink` command to create
-> symbolic link.
+> symbolic links.
 
 ## Windows-specific Configuration
 
-This project also contains WinGet Configuration files located at
+This project also contains WinGet Configuration files located in the
 [`windows/configurations`](./windows/configurations/) directory.
 
 ## Acknowledgements
@@ -50,7 +52,7 @@ This project also contains WinGet Configuration files located at
 - [The Lazy Neovim Starter](https://github.com/frans-johansson/lazy-nvim-starter)
   by Frans Johansson, used as a starting point for configuring Neovim.
 - Some Neovim configuration options adapted from
-  [`kickstart-nvim`](https://github.com/nvim-lua/kickstart.nvim).
+  [`kickstart.nvim`](https://github.com/nvim-lua/kickstart.nvim).
 
 ## License
 
