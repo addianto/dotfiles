@@ -3,12 +3,13 @@
 > My personal dotfiles, even though I mainly use Windows.
 
 This project contains my personal dotfiles.
-I try to organise them according to the [XDG Base Directory specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html).
+I try to organise them according to the
+[XDG Base Directory specification](https://specifications.freedesktop.org/basedir-spec/basedir-spec-latest.html).
 
 ## Installation
 
-Configure the XDG Base Directory-related environment variables in the user/home directory,
-such as:
+Configure the XDG Base Directory-related environment variables in the user/home
+directory, such as:
 
 - `XDG_DATA_HOME`
 - `XDG_CONFIG_HOME`
@@ -17,8 +18,7 @@ such as:
 
 On Windows, configure the environment variables manually via the Control Panel.
 Some automation might be possible in the future using the
-[`xPSDesiredStateConfiguration`](https://github.com/dsccommunity/xPSDesiredStateConfiguration)
-module.
+[`xPSDesiredStateConfiguration`](https://github.com/dsccommunity/xPSDesiredStateConfiguration) module.
 On Linux, run the [`xdg.sh`](./config/bash/common.d/xdg.sh) script once.
 
 After setting up the environment variables, create the XDG directories:
@@ -31,8 +31,9 @@ mkdir -p "$XDG_CACHE_HOME"
 ```
 
 Next, go into the [`config`](./config/) directory.
-Inside, create symbolic links for each directory and put them into `XDG_CONFIG_HOME`.
-For example, the following shell command creates a symbolic link to the `nvim` configuration directory and places it into `XDG_CONFIG_HOME`:
+Create symbolic links for each directory and put them into `XDG_CONFIG_HOME`.
+For example, the following shell command creates a symbolic link to the `nvim`
+configuration directory and places it into `XDG_CONFIG_HOME`:
 
 ```shell
 cd config
