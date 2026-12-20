@@ -83,6 +83,16 @@ properties:
         Ensure: Present
         Version: "157.0.8103.78"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: installRumdl
+      directives:
+        description: Install Rumdl
+        allowPrerelease: true
+      settings:
+        Id: rvben.rumdl
+        Source: winget
+        Ensure: Present
+        Version: "0.4.2"
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installVale
       directives:
         description: Install Vale
