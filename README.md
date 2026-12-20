@@ -7,7 +7,8 @@ I try to organise them according to the [XDG Base Directory specification](https
 
 ## Installation
 
-Configure the XDG Base Directory-related environment variables in the user/home directory, such as:
+Configure the XDG Base Directory-related environment variables in the user/home directory,
+such as:
 
 - `XDG_DATA_HOME`
 - `XDG_CONFIG_HOME`
@@ -36,16 +37,20 @@ cd config
 ln -s nvim "$XDG_CONFIG_HOME/nvim"
 ```
 
-> Note: On Windows, use the `New-Item -Type SymbolicLink` command to create symbolic link.
+> Note: On Windows, use the `New-Item -Type SymbolicLink` command to create
+> symbolic link.
 
 ## Windows-specific Configuration
 
-Besides dotfiles, this project also contains WinGet Configuration files located in the [`windows/configurations`](./windows/configurations/) directory.
+This project also contains WinGet Configuration files located at
+[`windows/configurations`](./windows/configurations/) directory.
 
 ## Acknowledgements
 
-- [The Lazy Neovim Starter](https://github.com/frans-johansson/lazy-nvim-starter) by Frans Johansson, used as a starting point for configuring Neovim.
-- Some Neovim configuration options adapted from [`kickstart-nvim`](https://github.com/nvim-lua/kickstart.nvim).
+- [The Lazy Neovim Starter](https://github.com/frans-johansson/lazy-nvim-starter)
+  by Frans Johansson, used as a starting point for configuring Neovim.
+- Some Neovim configuration options adapted from
+  [`kickstart-nvim`](https://github.com/nvim-lua/kickstart.nvim).
 
 ## License
 
