@@ -11,6 +11,16 @@ properties:
         MinVersion: "10.0.19041"
   resources:
     - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: installDSC
+      directives:
+        description: Install Microsoft Desired State Configuration
+        allowPrerelease: true
+      settings:
+        Id: Microsoft.DSC
+        Source: winget
+        Ensure: Present
+        Version: "3.3.0"
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installPowerShell
       directives:
         description: Install PowerShell
@@ -71,7 +81,7 @@ properties:
         Id: LibreWolf.LibreWolf
         Source: winget
         Ensure: Present
-        Version: "161.0-1"
+        Version: "162.0.1-1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installUngoogledChromium
       directives:
@@ -81,7 +91,17 @@ properties:
         Id: eloston.ungoogled-chromium
         Source: winget
         Ensure: Present
-        Version: "157.0.8103.78"
+        Version: "158.0.8127.36"
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: installRumdl
+      directives:
+        description: Install Rumdl
+        allowPrerelease: true
+      settings:
+        Id: rvben.rumdl
+        Source: winget
+        Ensure: Present
+        Version: "0.4.2"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installVale
       directives:
@@ -91,7 +111,7 @@ properties:
         Id: errata-ai.Vale
         Source: winget
         Ensure: Present
-        Version: "3.29.0"
+        Version: "3.32.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installNanaZip
       directives:
@@ -141,7 +161,7 @@ properties:
         Id: Microsoft.PowerToys
         Source: winget
         Ensure: Present
-        Version: "0.102.3101"
+        Version: "0.102.3290"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installWinSCP
       directives:
@@ -151,7 +171,7 @@ properties:
         Id: WinSCP.WinSCP
         Source: winget
         Ensure: Present
-        Version: "6.7.1"
+        Version: "6.7.2"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installOpenVPN
       directives:
@@ -161,7 +181,7 @@ properties:
         Id: OpenVPNTechnologies.OpenVPN
         Source: winget
         Ensure: Present
-        Version: "2.7.902"
+        Version: "2.7.1001"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installWireguard
       directives:
@@ -181,7 +201,7 @@ properties:
         Id: CPUID.CPU-Z
         Source: winget
         Ensure: Present
-        Version: "3.02"
+        Version: "3.02.1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installCzkawka
       directives:
