@@ -6,9 +6,9 @@ This directory contains WinGet Configuration files used to set up software packa
 
 Install the following DSC modules before running the WinGet Configuration files:
 
-- [`Microsoft.Windows.Developer`](https://www.powershellgallery.com/packages/Microsoft.Windows.Developer/0.2.1-alpha)
-- [`Microsoft.WinGet.DSC`](https://www.powershellgallery.com/packages/Microsoft.WinGet.DSC/1.8.1133-alpha)
-- [`xPSDesiredStateConfiguration `](https://www.powershellgallery.com/packages/xPSDesiredStateConfiguration/9.2.0-preview0008)
+- [`Microsoft.Windows.Developer`](https://www.powershellgallery.com/packages/Microsoft.Windows.Developer/0.4.0-alpha)
+- [`Microsoft.WinGet.DSC`](https://www.powershellgallery.com/packages/Microsoft.WinGet.DSC/1.30.320)
+- [`xPSDesiredStateConfiguration `](https://www.powershellgallery.com/packages/xPSDesiredStateConfiguration/9.2.2-preview0001)
 
 To install the modules, run:
 
@@ -28,9 +28,6 @@ winget configure --file .\configurations\common.winget
 winget configure --file .\configurations\devtools.winget
 winget configure --file .\configurations\office.winget
 ```
-
-Some configuration files are optional, such as those for setting up [LLM](./setupLLM.dsc.yaml)
-and installing [Visual Studio Code](./vscode.winget).
 
 ## References
 
