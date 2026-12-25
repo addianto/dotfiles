@@ -29,6 +29,11 @@ winget configure --file .\configurations\devtools.winget
 winget configure --file .\configurations\office.winget
 ```
 
+## List of Unavailable Software on WinGet
+
+- [`hf` (Hugging Face) CLI](https://huggingface.co/docs/huggingface_hub/main/en/guides/cli)
+  - Install using `uv tool`: `uv tool install hf`
+
 ## References
 
 - [Use WinGet to install and manage applications](https://learn.microsoft.com/en-us/windows/package-manager/winget/) article.
