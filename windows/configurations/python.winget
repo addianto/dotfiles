@@ -19,7 +19,7 @@ properties:
         Id: Python.Launcher
         Source: winget
         Ensure: Present
-        Version: "3.15.2"
+        Version: "3.15.3"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installUv
       directives:
@@ -29,7 +29,7 @@ properties:
         Id: astral-sh.uv
         Source: winget
         Ensure: Present
-        Version: "0.13.10"
+        Version: "0.14.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installRuff
       directives:
@@ -39,4 +39,4 @@ properties:
         Id: astral-sh.ruff
         Source: winget
         Ensure: Present
-        Version: "0.17.6"
+        Version: "0.17.8"

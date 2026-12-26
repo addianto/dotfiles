@@ -115,7 +115,7 @@ properties:
         Id: koalaman.shellcheck
         Source: winget
         Ensure: Present
-        Version: "0.11.0"
+        Version: "0.12.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installPnpm
       directives:
@@ -223,7 +223,7 @@ properties:
         Id: OpenTofu.Tofu
         Source: winget
         Ensure: Present
-        Version: "1.13.12"
+        Version: "1.13.13"
     - resource: xPSDesiredStateConfiguration/xEnvironment
       id: setRustupHome
       directives:
@@ -320,7 +320,7 @@ properties:
         Id: Microsoft.VisualStudioCode
         Source: winget
         Ensure: Present
-        Version: "1.149.0"
+        Version: "1.151.1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installTreeSitterCli
       directives:

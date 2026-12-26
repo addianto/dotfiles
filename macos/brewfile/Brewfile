@@ -53,6 +53,7 @@ brew "git-lfs"
 brew "git-xet"
 brew "golangci/tap/golangci-lint", trusted: true
 brew "hadolint"
+brew "hf"
 brew "jq"
 brew "k6"
 brew "neovide"
