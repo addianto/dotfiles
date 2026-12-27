@@ -241,6 +241,16 @@ properties:
         Source: winget
         Ensure: Present
         Version: "6.3.0.0"
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: installVeraCrypt
+      directives:
+        description: Install VeraCrypt
+        allowPrerelease: true
+      settings:
+        Id: IDRIX.VeraCrypt
+        Source: winget
+        Ensure: Present
+        Version: "1.26.31"
     - resource: Microsoft.PowerToys.Configure/PowerToysConfigure
       dependsOn:
         - installPowerToys
