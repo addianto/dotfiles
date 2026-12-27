@@ -11,15 +11,6 @@ properties:
         MinVersion: "10.0.19041"
   resources:
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallDockerDesktop
-      directives:
-        description: Uninstall Docker Desktop
-        allowPrerelease: true
-      settings:
-        Id: Docker.DockerDesktop
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installPodman
       directives:
         description: Install Podman
@@ -48,7 +39,7 @@ properties:
         Id: Kubernetes.kubectl
         Source: winget
         Ensure: Present
-        Version: "1.37.3"
+        Version: "1.38.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installMinikube
       dependsOn:
@@ -71,7 +62,7 @@ properties:
         Id: Helm.Helm
         Source: winget
         Ensure: Present
-        Version: "4.3.2" # See supported version skew in https://helm.sh/docs/topics/version_skew/
+        Version: "4.3.3" # See supported version skew in https://helm.sh/docs/topics/version_skew/
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installK9s
       directives:
@@ -81,7 +72,7 @@ properties:
         Id: Derailed.k9s
         Source: winget
         Ensure: Present
-        Version: "0.51.0" # See version compatibility matrix in https://github.com/derailed/k9s#k8s-compatibility-matrix
+        Version: "0.60.0" # See version compatibility matrix in https://github.com/derailed/k9s#k8s-compatibility-matrix
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installKubeLinter
       directives:

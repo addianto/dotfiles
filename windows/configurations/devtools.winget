@@ -105,7 +105,7 @@ properties:
         Id: JetBrains.Toolbox
         Source: winget
         Ensure: Present
-        Version: "3.10.1.0"
+        Version: "3.10.2.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installShellcheck
       directives:
@@ -157,15 +157,6 @@ properties:
         Ensure: Present
         Version: "2.4.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallPostman
-      directives:
-        description: Uninstall Postman
-        allowPrerelease: true
-      settings:
-        Id: Postman.Postman
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installDBeaver
       directives:
         description: Install DBeaver Community Edition
@@ -174,16 +165,7 @@ properties:
         Id: DBeaver.DBeaver.Community
         Source: winget
         Ensure: Present
-        Version: "26.3.0"
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallGoogleCloudSDK
-      directives:
-        description: Uninstall Google Cloud SDK
-        allowPrerelease: true
-      settings:
-        Id: Google.CloudSDK
-        Source: winget
-        Ensure: Absent
+        Version: "26.3.1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installAzureCLI
       directives:
@@ -284,33 +266,6 @@ properties:
         Id: MiKTeX.MiKTeX
         Source: winget
         Ensure: Present
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallMsODBCDriver18
-      directives:
-        description: Uninstall Microsoft ODBC Driver 18
-        allowPrerelease: true
-      settings:
-        Id: Microsoft.msodbcsql.18
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallSSMS22
-      directives:
-        description: Uninstall SQL Server Management Studio 22
-        allowPrerelease: true
-      settings:
-        Id: Microsoft.SQLServerManagementStudio.22
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallOLEDBDriver
-      directives:
-        description: Uninstall Microsoft OLE DB Driver for SQL Server
-        allowPrerelease: true
-      settings:
-        Id: Microsoft.SQLServer.OLEDBDriver
-        Source: winget
-        Ensure: Absent
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installVisualStudioCode
       directives:
