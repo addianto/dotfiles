@@ -29,4 +29,4 @@ properties:
         Id: kangfenmao.CherryStudio
         Source: winget
         Ensure: Present
-        Version: "2.2.11"
+        Version: "2.2.12"
