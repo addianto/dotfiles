@@ -251,6 +251,16 @@ properties:
         Source: winget
         Ensure: Present
         Version: "1.26.31"
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: installBitwarden
+      directives:
+        description: Install Bitwarden
+        allowPrerelease: true
+      settings:
+        Id: Bitwarden.Bitwarden
+        Source: winget
+        Ensure: Present
+        Version: "2026.11.2"
     - resource: Microsoft.PowerToys.Configure/PowerToysConfigure
       dependsOn:
         - installPowerToys
