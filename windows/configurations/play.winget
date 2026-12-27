@@ -19,7 +19,7 @@ properties:
         Id: DMM.GamePlayer
         Source: winget
         Ensure: Present
-        Version: "5.5.28"
+        Version: "5.5.30"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installSteam
       directives:

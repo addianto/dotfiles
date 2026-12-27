@@ -19,7 +19,7 @@ properties:
         Id: dotPDN.PaintDotNet
         Source: winget
         Ensure: Present
-        Version: "5.2"
+        Version: "5.2.1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installKrita
       directives:
@@ -119,16 +119,7 @@ properties:
         Id: PeterPawlowski.foobar2000
         Source: winget
         Ensure: Present
-        Version: "2.26.3"
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallHoneyview
-      directives:
-        description: Uninstall Honeyview
-        allowPrerelease: true
-      settings:
-        Id: Bandisoft.Honeyview
-        Source: winget
-        Ensure: Absent
+        Version: "2.26.5"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installBandiView
       directives:
@@ -138,7 +129,7 @@ properties:
         Id: Bandisoft.BandiView
         Source: winget
         Ensure: Present
-        Version: "8.05"
+        Version: "8.06"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installLAME
       directives:

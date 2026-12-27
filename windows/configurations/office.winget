@@ -20,15 +20,6 @@ properties:
         Source: winget
         Ensure: Present
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallTeams
-      directives:
-        description: Uninstall Microsoft Teams (WinGet)
-        allowPrerelease: true
-      settings:
-        Id: Microsoft.Teams
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installTeams
       directives:
         description: Install Microsoft Teams
@@ -37,15 +28,6 @@ properties:
         Id: XP8BT8DW290MPQ
         Source: msstore
         Ensure: Present
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallZoom
-      directives:
-        description: Uninstall Zoom (WinGet)
-        allowPrerelease: true
-      settings:
-        Id: Zoom.Zoom
-        Source: winget
-        Ensure: Absent
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installZoom
       directives:
@@ -64,4 +46,4 @@ properties:
         Id: Mozilla.Thunderbird.en-GB
         Source: winget
         Ensure: Present
-        Version: "161.0"
+        Version: "162.0"
