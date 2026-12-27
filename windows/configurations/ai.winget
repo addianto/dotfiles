@@ -11,15 +11,6 @@ properties:
         MinVersion: "10.0.19041"
   resources:
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallWitsy
-      directives:
-        description: Uninstall Witsy
-        allowPrerelease: true
-      settings:
-        Id: KochavaStudios.Witsy
-        Source: winget
-        Ensure: Absent
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installAntigravityCLI
       directives:
         description: Install Antigravity CLI
