@@ -47,3 +47,4 @@ properties:
         Source: winget
         Ensure: Present
         Version: "162.0"
+# vim: filetype=yaml

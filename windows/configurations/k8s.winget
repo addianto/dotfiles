@@ -83,3 +83,4 @@ properties:
         Source: winget
         Ensure: Present
         Version: "0.8.3"
+# vim: filetype=yaml

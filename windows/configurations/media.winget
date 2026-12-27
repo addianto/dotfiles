@@ -140,3 +140,4 @@ properties:
         Source: winget
         Ensure: Present
         Version: "4.0"
+# vim: filetype=yaml

@@ -40,3 +40,4 @@ properties:
     # TODO: Automate llama.cpp installation using DSC resource(s)
     #       1. Extract the archive files into ~/.local/opt/llama.cpp
     #       2. Create a symbolic link to the llama.cpp executable in ~/.local/bin
+# vim: filetype=yaml

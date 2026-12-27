@@ -33,6 +33,13 @@ winget configure --file .\configurations\office.winget
 
 - [`hf` (Hugging Face) CLI](https://huggingface.co/docs/huggingface_hub/main/en/guides/cli)
   - Install using `uv tool`: `uv tool install hf`
+- ['yaml-language-server`](https://github.com/redhat-developer/yaml-language-server)
+  - Run via `pnpm dlx`/`pnpx` with globally installed Node runtime:
+
+    ```shell
+    pnpm runtime --global set node lts
+    pnpm dlx yaml-language-server@2.0.0 --stdio
+    ```
 
 ## References
 

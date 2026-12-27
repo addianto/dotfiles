@@ -30,3 +30,4 @@ properties:
         Source: winget
         Ensure: Present
         Version: "2.2.12"
+# vim: filetype=yaml

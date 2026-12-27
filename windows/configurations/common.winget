@@ -342,3 +342,4 @@ properties:
           Enabled: false
         Workspaces:
           Enabled: false
+# vim: filetype=yaml
