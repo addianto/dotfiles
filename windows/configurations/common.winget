@@ -39,7 +39,7 @@ properties:
         Id: JanDeDobbeleer.OhMyPosh
         Source: winget
         Ensure: Present
-        Version: "33.4.4"
+        Version: "33.6.1"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installWindowsTerminal
       dependsOn:
@@ -131,7 +131,7 @@ properties:
         Id: DigitalScholar.Zotero
         Source: winget
         Ensure: Present
-        Version: "10.0.10"
+        Version: "11.0"
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installSSHFS
       directives:
@@ -212,15 +212,6 @@ properties:
         Source: winget
         Ensure: Present
         Version: "12.0.2"
-    - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: uninstallViscosity
-      directives:
-        description: Uninstall Viscosity
-        allowPrerelease: true
-      settings:
-        Id: SparkLabs.Viscosity
-        Source: winget
-        Ensure: Absent
     - resource: Microsoft.WinGet.DSC/WinGetPackage
       id: installMicrosoftPCManager
       directives:
